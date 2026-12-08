@@ -6,8 +6,9 @@ Business-card contact pages for Sembuh AI, served by the Cloudflare Worker `cont
 | --- | --- |
 | David Jendra, COO & Co-Founder | `public/david/index.html` → `/david` |
 | Indi Bintang, Commercial Lead | `public/indi/index.html` → `/indi` |
+| Claudio Perlini, CEO & Co-Founder | `public/claudio/index.html` → `/claudio` |
 
-`/` redirects to www.codemasters.id. Unknown paths show `public/404.html`.
+`/` redirects to enterlabs.ai. Unknown paths show `public/404.html`.
 
 ## Deploy
 The Worker is connected to this repo (Cloudflare → Workers & Pages → contact-card → Settings → Build).

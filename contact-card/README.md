@@ -1,6 +1,6 @@
 # contact-card
 
-Business-card contact pages for Sembuh AI, served by the Cloudflare Worker `contact-card`.
+Business-card contact pages for Enterlabs, served by the Cloudflare Worker `enterlabs`.
 
 | Person | Page |
 | --- | --- |
@@ -11,8 +11,9 @@ Business-card contact pages for Sembuh AI, served by the Cloudflare Worker `cont
 `/` redirects to enterlabs.ai. Unknown paths show `public/404.html`.
 
 ## Deploy
-The Worker is connected to this repo (Cloudflare → Workers & Pages → contact-card → Settings → Build).
-Every push to `main` redeploys automatically. Config is in `wrangler.jsonc`.
+From this folder: `npx wrangler login` once, then `npx wrangler deploy`. Config is in `wrangler.jsonc`.
+To redeploy on every push instead, connect the Worker to the repo (Cloudflare → Workers & Pages → enterlabs →
+Settings → Build) with root directory `contact-card`.
 
 ## Add or edit a person
 - Edit: change the text in `public/<name>/index.html` and push. The QR keeps working because the path stays the same.
